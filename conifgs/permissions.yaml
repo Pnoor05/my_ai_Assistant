@@ -1,0 +1,16 @@
+default:
+  file_write: true
+  git_push: false
+  system_cmds: false
+  web_access: false
+
+admin:
+  file_write: true
+  git_push: true
+  system_cmds: true
+  web_access: true
+
+ci_cd:
+  git_push: true
+  file_write: true
+  system_cmds: false

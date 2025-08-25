@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project Health</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div id="health-dashboard"></div>
+    <script>
+        fetch('/health')
+            .then(r => r.json())
+            .then(data => {
+                Plotly.newPlot('health-dashboard', [{
+                    values: [data.files.count, data.dependencies],
+                    labels: ['Files', 'Dependencies'],
+                    type: 'pie'
+                }]);
+            });
+    </script>
+</body>
+</html>

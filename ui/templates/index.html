@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bolt-Style Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div id="response" class="response-box"></div>
+        <input type="text" id="userInput" placeholder="Ask me anything...">
+        <button onclick="sendPrompt()">Send</button>
+    </div>
+
+    <script>
+        const responseBox = document.getElementById('response');
+        const userInput = document.getElementById('userInput');
+        
+        function sendPrompt() {
+            const prompt = userInput.value;
+            responseBox.innerHTML += `<div class="user-msg">You: ${prompt}</div>`;
+            userInput.value = '';
+            
+            const eventSource = new EventSource(`/chat?prompt=${encodeURIComponent(prompt)}`);
+            
+            eventSource.onmessage = function(e) {
+                responseBox.innerHTML += e.data.replace('data: ', '');
+                responseBox.scrollTop = responseBox.scrollHeight;
+            };
+            
+            eventSource.onerror = function() {
+                eventSource.close();
+            };
+        }
+    </script>
+</body>
+</html>

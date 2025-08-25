@@ -1,0 +1,14 @@
+# configs/watchdog.yaml
+monitor:
+  paths:
+    - "configs/permissions.yaml"
+    - ".env"
+  debounce: 1.0  # seconds
+
+logging:
+  level: "INFO"
+  file: "logs/watchdog.log"
+
+exclusions:
+  - "*.tmp"
+  - "*.bak"

@@ -1,0 +1,25 @@
+.chat-container {
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.response-box {
+    height: 500px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 10px;
+    overflow-y: auto;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.user-msg {
+    color: #0066cc;
+    margin: 5px 0;
+}
+
+input, button {
+    padding: 10px;
+    font-size: 16px;
+}
