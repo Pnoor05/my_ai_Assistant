@@ -1,9 +1,7 @@
 My AI Assistant
-A modular, voice-controlled desktop AI assistant built in Python. This project demonstrates modern software development practices including Object-Oriented Programming (OOP), API integration, and modular design to create a robust and extensible personal assistant.
 
-https://img.shields.io/badge/Python-3.8%252B-blue?logo=python
-https://img.shields.io/badge/Status-Functional%2520Prototype-success
-https://img.shields.io/badge/License-MIT-green
+
+A modular, voice-controlled desktop AI assistant built in Python. This project demonstrates modern software development practices including Object-Oriented Programming (OOP), API integration, and modular design to create a robust and extensible personal assistant.
 
 🚀 Features
 Voice Interaction: Seamless speech-to-text and text-to-speech capabilities for natural communication.
