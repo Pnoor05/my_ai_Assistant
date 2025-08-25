@@ -37,15 +37,4 @@ Data Persistence: sqlite3 for local data storage
 
 Software Principles: Object-Oriented Programming (OOP), Separation of Concerns, Modular Design
 
-Project Structure
-text
-my_ai_assistant/
-├── main.py              # Main application entry point
-├── assistant.py         # Core assistant logic & orchestrator
-├── voice_module.py      # Voice input/output class (Speech-to-Text, Text-to-Speech)
-├── web_search.py        # Web API integration class (Search, News, Wikipedia)
-├── database.py          # SQLite database handler class
-├── utils.py             # Helper functions (time, date formatting)
-├── config.json          # Configuration settings (API keys, settings)
-├── requirements.txt     # Project dependencies
-└── README.md
+
